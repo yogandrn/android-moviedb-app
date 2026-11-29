@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/space_8"
+    android:background="@drawable/bg_video_chip"
+    android:clickable="true"
+    android:focusable="true"
+    android:maxWidth="220dp"
+    android:maxLines="1"
+    android:ellipsize="end"
+    android:minHeight="48dp"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="@dimen/space_12"
+    android:textAppearance="@style/TextAppearance.App.Label" />

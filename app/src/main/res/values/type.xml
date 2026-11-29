@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TODO(user): ganti ke @font/app_font_family setelah file font ditambahkan -->
+    <style name="TextAppearance.App.Base" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextAppearance.App.Display" parent="TextAppearance.App.Base">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.App.Headline" parent="TextAppearance.App.Base">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.App.Title" parent="TextAppearance.App.Base">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.App.Body" parent="TextAppearance.App.Base">
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.App.Label" parent="TextAppearance.App.Base">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.App.Caption" parent="TextAppearance.App.Base">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <!-- res/font/app_font_family.xml (buat setelah file font ada)
+    <font-family xmlns:android="http://schemas.android.com/apk/res/android">
+        <font android:fontStyle="normal" android:fontWeight="400" android:font="@font/app_regular" />
+        <font android:fontStyle="normal" android:fontWeight="500" android:font="@font/app_medium" />
+        <font android:fontStyle="normal" android:fontWeight="700" android:font="@font/app_bold" />
+    </font-family> -->
+</resources>
